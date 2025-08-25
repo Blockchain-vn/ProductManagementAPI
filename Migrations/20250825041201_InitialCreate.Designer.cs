@@ -12,7 +12,7 @@ using ProductManagement.API.Data;
 namespace ProductManagement.API.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20250824031713_InitialCreate")]
+    [Migration("20250825041201_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
@@ -277,7 +277,6 @@ namespace ProductManagement.API.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Description")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Name")
